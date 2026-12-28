@@ -1,0 +1,4 @@
+LIBRARY hello
+EXPORTS
+    hello
+    hello_free
